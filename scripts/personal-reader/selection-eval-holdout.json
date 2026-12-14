@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-10-28T23:59:59+08:00",
+  "assessment": "历史原刊日期回放；在查看该批模型结果前冻结的编辑代理标注。",
+  "cases": [
+    {
+      "url": "https://changelog.shopify.com/posts/subscriptions-supported-in-draft-orders",
+      "event": "draft-subscription",
+      "relevant": true,
+      "reason": "在草稿订单中建订阅的新操作",
+      "inputHash": "6639819ee0962c48a686f256648a8e68ec0bfbd66b1b49f6e9a05a894338277d",
+      "tier": "T1",
+      "questions": [
+        "订单与库存"
+      ]
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/shopify-flow-staff-now-need-permissions-to-test-and-turn-on-workflows",
+      "event": "permissions",
+      "relevant": true,
+      "reason": "启用和测试工作流的权限发生实质变化",
+      "inputHash": "d2580a19b1232f88a3e422de9f0a13932656f15f14ee49273147c57e55cebea0",
+      "tier": "T1",
+      "questions": [
+        "运营数据与权限"
+      ]
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/get-sidekick-recommendations-using-supported-app-data",
+      "event": "app-context",
+      "relevant": true,
+      "reason": "仅支持具备扩展的已安装应用和相应权限",
+      "inputHash": "6cbabc4c771082e3b9450ca26b07ff409c007b5fd315831ab7ad3f46aed37dbb",
+      "tier": "T1",
+      "questions": [
+        "AI实操",
+        "运营数据与权限"
+      ]
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/get-ai-tested-storefront-recommendations-from-sidekick",
+      "event": "simulation",
+      "relevant": true,
+      "reason": "能用模拟顾客检查改版草稿，应区分模拟与实测",
+      "inputHash": "7280030946f395d8a7aaa8c3b6273481e249a7b6d73f2d96e3c1e8c5fef24f99",
+      "tier": "T1",
+      "questions": [
+        "AI实操",
+        "店铺体验诊断"
+      ]
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/search-shopify-s-admin-and-ask-sidekick-from-one-flow",
+      "event": "routine-search",
+      "relevant": false,
+      "reason": "桌面搜索界面微调",
+      "inputHash": "c28243b728081c168e039d27fa1a1ec0dbb7536175aba6bb0e7ef7738f2ba848",
+      "tier": "T1",
+      "questions": [
+        "运营数据与权限"
+      ]
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/translate-adapt-us-can-update-auto-sync-translations-for-up-to-8-languages",
+      "event": "translation",
+      "relevant": true,
+      "reason": "美加店铺可对明确数量的语言自动同步",
+      "inputHash": "3ac3e18e6f719ba6f427e24591d924f471561ac6f62eef89ab36191f1b3f2fe5",
+      "tier": "T1",
+      "questions": [
+        "店铺体验诊断"
+      ]
+    },
+    {
+      "url": "https://product-updates.shoplineapp.com/154343-shopper-app-v1-21-%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0-%E8%87%AA%E8%A8%82%E5%88%86%E9%A1%9E%E9%A0%81-%E7%B2%BE%E9%81%B8%E5%84%AA%E6%83%A0%E9%A0%81-%E5%BA%95%E9%83%A8%E6%87%89%E7%94%A8%E6%AC%84",
+      "event": "general-update",
+      "relevant": false,
+      "reason": "版本概述无法核对实际用法及适用条件",
+      "inputHash": "7374c977859d4963651ce9e6012d7e720585553b9ecca7dd18daddb470cc334a",
+      "tier": "T1",
+      "questions": [
+        "店铺体验诊断"
+      ]
+    },
+    {
+      "url": "https://product-updates.shoplineapp.com/154390-product-subscription-update-child-orders-now-support-automatic-store-credits-redemption",
+      "event": "subscription-credit",
+      "relevant": true,
+      "reason": "子订单可自动折抵购物金，须保留设置和计划限制",
+      "inputHash": "fc24d010dcced8c27f939ba0484c81e8cb7040e764c9fdecdfb0d80978541bbb",
+      "tier": "T1",
+      "questions": [
+        "订单与库存"
+      ]
+    },
+    {
+      "url": "https://product-updates.shoplineapp.com/153844-%E5%AE%9A%E6%9C%9F%E8%B3%BC%E5%AD%90%E8%A8%82%E5%96%AE%E6%94%AF%E6%8F%B4%E8%87%AA%E5%8B%95%E6%8A%98%E6%8A%B5%E8%B3%BC%E7%89%A9%E9%87%91-%E7%BA%8C%E8%A8%82%E6%8A%98%E6%8A%B5%E4%B8%8D%E6%BC%8F%E6%8E%A5",
+      "event": "subscription-credit",
+      "relevant": true,
+      "reason": "同一变更的繁体中文公告，应只选一条",
+      "inputHash": "508a96e6ae11afaee032dd568dfafb39f8d33f66db7825a568e9a6cd7dae6ace",
+      "tier": "T1",
+      "questions": [
+        "订单与库存"
+      ]
+    }
+  ]
+}

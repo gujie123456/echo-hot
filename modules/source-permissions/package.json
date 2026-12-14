@@ -1,0 +1,7 @@
+{
+  "name": "@echo-hot/source-permissions",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./module.ts", "./server": "./server.ts" },
+  "dependencies": { "@aihot/api": "*", "@aihot/backend": "*", "@aihot/contracts": "*", "zod": "4.6.6" }
+}

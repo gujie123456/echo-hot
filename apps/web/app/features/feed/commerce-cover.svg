@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440">
+  <defs>
+    <linearGradient id="sea" x2="1" y2="1">
+      <stop stop-color="#062e32"/><stop offset="1" stop-color="#256561"/>
+    </linearGradient>
+    <pattern id="grid" width="90" height="52" patternUnits="userSpaceOnUse">
+      <path d="m0 0 90 52m0-52L0 52" fill="none" stroke="#a3d3ba" stroke-opacity=".14"/>
+    </pattern>
+    <g id="parcel">
+      <path d="M0 0 96-55 192 0 96 55Z" fill="#f6d8a2"/>
+      <path d="m0 0 96 55v103L0 103" fill="#d8a172"/>
+      <path d="m192 0-96 55v103l96-55" fill="#ad5c41"/>
+      <path d="m136-32 17 10-96 55v35l-17-10V23" fill="#fff1cb"/>
+      <path d="m116 74 48-28v33l-48 28Z" fill="#fff5da"/>
+      <path stroke="#453c33" stroke-width="3" d="M124 78v15m5-18v15m8-20v15m4-17v15m8-20v15m6-18v15"/>
+    </g>
+  </defs>
+  <path fill="url(#sea)" d="M0 0h1120v440H0z"/><path fill="url(#grid)" d="M0 0h1120v440H0z"/>
+  <circle cx="862" cy="173" r="142" fill="#f58858"/>
+  <path d="M120 328 460 131 787 320 1120 128M338 440 700 232 1065 443" stroke="#d0e5bf" stroke-width="3" stroke-dasharray="5 10" fill="none"/>
+  <g fill="#e5efcd"><circle cx="460" cy="131" r="9"/><circle cx="1047" cy="171" r="9"/><circle cx="392" cy="409" r="9"/></g>
+  <path d="M370 380 648 216 957 394 868 440H478Z" fill="#052c2e" opacity=".56"/>
+  <use href="#parcel" transform="translate(585 226) scale(1.04)"/>
+  <use href="#parcel" transform="translate(787 243) scale(.95)"/>
+  <use href="#parcel" transform="translate(618 101) scale(1.1)"/>
+  <use href="#parcel" transform="translate(477 282) scale(.72)"/>
+</svg>

@@ -1,0 +1,28 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.cache/
+.DS_Store
+.data/
+
+# Web production build
+apps/web/build/
+apps/web/.react-router/
+
+# Font package unpacked to regenerate the report nameplates (docs/customize.md)
+package/
+fontsource-noto-sans-sc-*.tgz
+
+# Local settings, runtime material and private keys
+*.local
+*.log
+*.pem
+*.key
+*.p12
+*.dump
+*.sqlite*
+*.db
+__pycache__/
+*.pyc

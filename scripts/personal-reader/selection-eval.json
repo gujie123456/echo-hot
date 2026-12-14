@@ -1,0 +1,174 @@
+{
+  "checkedAt": "2026-11-07T18:06:54.115+08:00",
+  "assessment": "编辑代理在查看新模型输出前拟定；不是用户标注或独立人工金标。",
+  "cases": [
+    {
+      "url": "https://www.ebrun.com/20261105/718372.shtml",
+      "event": "mixed-digest",
+      "relevant": false,
+      "reason": "多事件罗列，无单一新进展",
+      "inputHash": "28707c602455e71f707ddfae0abd85cdfeff77c062b0080481613c745763507e",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.ebrun.com/20261106/718454.shtml",
+      "event": "regional-stats",
+      "relevant": false,
+      "reason": "综合消费指标没有标出平台经营影响",
+      "inputHash": "640b101a81db6a592bc497c0fa6f42523b5c8b002f0cf0302789b7dd6ede9704",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727539.shtml",
+      "event": "food-index",
+      "relevant": false,
+      "reason": "宏观食品指标，没有零售转换口径",
+      "inputHash": "4d60b3abec8bee10c085605b506341325977d7b8b5c82cdd1f9a037b7618b65d",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727421.shtml",
+      "event": "apple-export",
+      "relevant": false,
+      "reason": "单批水果出口，无可迁移经营动作",
+      "inputHash": "a0b933321bffca83104dffe4287359a32ef46990b6a335934927afecc369402e",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.chinanews.com.cn/cj/2026/11-06/10727388.shtml",
+      "event": "roadshow",
+      "relevant": false,
+      "reason": "活动现场没有可操作变化",
+      "inputHash": "236ecccef70e60644b462d9ab7aa74f9e8c991204d2e47eed5e073264921b59b",
+      "tier": "T2"
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/review-app-access-and-security-information-in-shopify-admin",
+      "event": "app-permissions",
+      "relevant": true,
+      "reason": "商家可以查看应用近期活动、敏感权限和安全问题",
+      "inputHash": "3d1b3f4895a43d7ba497553e426e623eddb0d407da5609ef5c008f35c5378acf",
+      "tier": "T1"
+    },
+    {
+      "url": "https://sc.isd.gov.hk/TuniS/www.info.gov.hk/gia/general/202611/06/P2026110600335.htm",
+      "event": "spain-mail",
+      "relevant": true,
+      "reason": "邮政机构明确受影响目的地，卖家可调整配送承诺",
+      "inputHash": "4264903f4edd4aa0695755e4e73a3109450b0ae1ac282a4a5755d9bc5c3859ff",
+      "tier": "T1"
+    },
+    {
+      "url": "https://www.ebrun.com/20261106/718416.shtml",
+      "event": "brand-promo",
+      "relevant": false,
+      "reason": "摘要仅有品牌价值判断",
+      "inputHash": "3b1a82d73a143b6be7297eb4b9252309b747a50a0f7e8790bd5b0bdc80b46bc6",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.pai.com.cn/p/01m6r3z8ccexaadee8738vjt30",
+      "event": "sale-target",
+      "relevant": false,
+      "reason": "合作与销售目标未提供已兑现的经营变化",
+      "inputHash": "15b8441dc1f44c16c5b28266d3b295426dffdf55619dd0accd2e3fc562a150ad",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.pai.com.cn/p/01m6r2tf6n49rtr4qr2w5edhqp",
+      "event": "automotive",
+      "relevant": false,
+      "reason": "部门设立不构成平台经营变化",
+      "inputHash": "913bfba629e308a62eac72e00853139c8ca261e60f43458c824c3fd96f3821bc",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.pai.com.cn/p/01m6qr0y7rymyksj58zvb4c0ve",
+      "event": "phone-platform",
+      "relevant": false,
+      "reason": "当前摘要不支持电商经营结论",
+      "inputHash": "8449cfdf396c9d29b8fdd88f0b08289bb736ea142aa6ba97b245b82668c60a2d",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.chwang.com/news/211883974381",
+      "event": "text-shopping",
+      "relevant": true,
+      "reason": "确切的美国有限开放，应保留邀请限制",
+      "inputHash": "4f4003e63e0b9706a46995d8f343931a84688ad1e7543611adde319e41c74fbf",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.chwang.com/article/211858288387",
+      "event": "seller-fees",
+      "relevant": true,
+      "reason": "与官方费用公告属于同一件事",
+      "inputHash": "fc8cf84b63567e539e0f608d1c768ebe4445cbb74052dd08e767b19009172d01",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.chwang.com/news/211847717045",
+      "event": "unverified-claim",
+      "relevant": false,
+      "reason": "指控缺少可核查裁定，不能据此断言存在涨价",
+      "inputHash": "de593fc7dc58a900482fb9b835ea1976d45f520fc045f706922b2554ab2aa130",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.chwang.com/news/211847716247",
+      "event": "seller-fees",
+      "relevant": true,
+      "reason": "同一费率调整报道应合并",
+      "inputHash": "a0d8471c1fc10170b3af85fff1239063d97019f594daa1360fcd6dd59912bcd6",
+      "tier": "T2"
+    },
+    {
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_b50b568793fe44a3afb70aac1a11cd2a.html",
+      "event": "publicity-event",
+      "relevant": false,
+      "reason": "启动仪式仅列嘉宾和参会人数",
+      "inputHash": "d9050b3e394dbd9e54ff2cbf9e5695e3b814f78405e2fb54e6ae10ab04cc9836",
+      "tier": "T1"
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop?utm_source=rss",
+      "event": "text-shopping",
+      "relevant": true,
+      "reason": "官方证实以短信访问购物助手的真实开放范围",
+      "inputHash": "de28005a09fa0c4ece8213b815033db0de7d25023cba58daf70eb66f408c7d6e",
+      "tier": "T1"
+    },
+    {
+      "url": "https://developer.woocommerce.com/2026/11/06/woo-latest-security/",
+      "event": "weekly-security",
+      "relevant": false,
+      "reason": "摘要承诺介绍安全措施，未说明这次可采用哪项变更",
+      "inputHash": "0e4c07bc40bbbc0c259fc9d0809d150f39ddfe1de78786cf0779e9ae6e4eea3a",
+      "tier": "T1"
+    },
+    {
+      "url": "https://school.xiaohongshu.com/rule/detail/157/119982",
+      "event": "buyer-rule",
+      "relevant": true,
+      "reason": "已核对生效阶段和使用对象",
+      "inputHash": "dd6b2809b7db4b8621c5caac39c55414b392f913f4257ea1d52644eacce4c07a",
+      "tier": "T1"
+    },
+    {
+      "url": "https://sellingpartners.aboutamazon.com/update-to-us-referral-and-fulfillment-by-amazon-fees-for-2027",
+      "event": "seller-fees",
+      "relevant": true,
+      "reason": "已正式公布可量化的订价成本，保留未来生效日",
+      "inputHash": "be3754e5bff53d1c56dc573fd87bc0afce8d6d93fee90c781402e4d8b5c49675",
+      "tier": "T1"
+    },
+    {
+      "url": "https://store.weixin.qq.com/chengzhang/article/wiki?category_key=growth_center_rule_for_store&docid=6943&nonce=9d8f1a558d32a61b",
+      "event": "shop-quality",
+      "relevant": true,
+      "reason": "已核对生效的店铺考核调整",
+      "inputHash": "422f105b5e1380354a4c6d639af7cd85c82d48ffe991615e2b86df365d1fcf19",
+      "tier": "T1"
+    }
+  ]
+}

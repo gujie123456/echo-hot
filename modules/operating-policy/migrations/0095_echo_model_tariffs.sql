@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS echo_model_tariffs (
+  service text NOT NULL,
+  model text NOT NULL,
+  kind text NOT NULL CHECK (kind IN ('chat', 'embedding')),
+  currency text NOT NULL CHECK (currency = 'CNY'),
+  context_tokens integer NOT NULL CHECK (context_tokens > 0),
+  output_tokens integer NOT NULL CHECK (output_tokens >= 0),
+  input_micros_per_mtok bigint NOT NULL CHECK (input_micros_per_mtok >= 0),
+  output_micros_per_mtok bigint NOT NULL CHECK (output_micros_per_mtok >= 0),
+  per_request_micros bigint NOT NULL CHECK (per_request_micros >= 0),
+  max_batch_items integer NOT NULL CHECK (max_batch_items BETWEEN 1 AND 100),
+  covers_all_charges boolean NOT NULL DEFAULT false,
+  valid_from timestamptz NOT NULL,
+  expires_at timestamptz NOT NULL,
+  evidence text NOT NULL,
+  reviewed_by text NOT NULL,
+  reviewed_at timestamptz NOT NULL DEFAULT now(),
+  revision integer NOT NULL DEFAULT 1,
+  PRIMARY KEY (service, model)
+);

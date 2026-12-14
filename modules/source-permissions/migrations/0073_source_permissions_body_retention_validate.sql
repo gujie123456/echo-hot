@@ -1,0 +1,1 @@
+ALTER TABLE source_permissions VALIDATE CONSTRAINT source_permissions_body_retention_positive;

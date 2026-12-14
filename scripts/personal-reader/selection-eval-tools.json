@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-10-30T12:00:00+08:00",
+  "assessment": "历史按原刊时点回放。11条资料、事件及期望于本机2026-11-07 19:29冻结，先于查看两版结果。业务问题标签用于分组观察。标注来自编辑代理。",
+  "cases": [
+    {
+      "url": "https://changelog.shopify.com/posts/waive-outstanding-order-balances",
+      "event": "order-balance",
+      "relevant": true,
+      "reason": "商家能在订单页处理应收余额",
+      "tier": "T1",
+      "inputHash": "36a8490c3a267b1dfd7fedc303abf8ab6a7bf4685c77ad22d2a6fcdfe5e40a82",
+      "questions": [
+        "订单与库存"
+      ]
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging",
+      "event": "messaging",
+      "relevant": true,
+      "reason": "弃购召回等模板可在明确工具中设置",
+      "tier": "T1",
+      "inputHash": "b8075c2101ed72485252b07ed85c7fb18cbb4ed6baa0adb6e1eb55651262f0f2",
+      "questions": [
+        "投放与顾客触达"
+      ]
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/more-channels-and-features-now-available-in-campaign-autopilot",
+      "event": "autopilot",
+      "relevant": true,
+      "reason": "面向所有商家的投放设置及限制发生变化",
+      "tier": "T1",
+      "inputHash": "17baa82cb84fa50fe2e002bd83095b0363986b1394522873ab44a2789af00f5d",
+      "questions": [
+        "投放与顾客触达",
+        "AI实操"
+      ]
+    },
+    {
+      "url": "https://changelog.shopify.com/posts/simgym-adds-shopping-goals-with-more-actionable-insights-and-visual-guidance",
+      "event": "simulation-goals",
+      "relevant": true,
+      "reason": "可设置模拟购物目标并用图示检查改版",
+      "tier": "T1",
+      "inputHash": "11e794d1c1d66cb6c716cc5e1998cbf2656d0e66141a4f327c5423c6fe7c1146",
+      "questions": [
+        "AI实操",
+        "店铺体验诊断"
+      ]
+    },
+    {
+      "url": "https://product-updates.shoplineapp.com/154639-shopline-mcp-%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%B7%9A-%E4%B8%B2%E6%8E%A5-ai-%E6%8F%90%E5%8D%87%E7%87%9F%E9%81%8B%E6%95%88%E7%8E%87",
+      "event": "store-ai",
+      "relevant": true,
+      "reason": "可接对话工具查商店数据和运营，实际工作明确",
+      "tier": "T1",
+      "inputHash": "7682bf6b29825bf5b287233c02a29e1b67dd357d550edf49f1b691eaa4cebdfd",
+      "questions": [
+        "AI实操",
+        "运营数据与权限"
+      ]
+    },
+    {
+      "url": "https://product-updates.shoplineapp.com/153969-%E5%80%89%E5%BA%AB%E7%AE%A1%E7%90%86%E5%86%8D%E5%8D%87%E7%B4%9A-%E6%94%AF%E6%8F%B4%E7%B8%BD%E5%80%89%E7%8D%A8%E7%AB%8B%E9%80%B2%E8%B2%A8-%E8%AA%BF%E6%92%A5",
+      "event": "warehouse-transfer",
+      "relevant": true,
+      "reason": "可从后台对指定总仓进货和调拨",
+      "tier": "T1",
+      "inputHash": "3531b58359864b915f27eda2b621b6e127005ceb997d6f96efe8650a9f6a384b",
+      "questions": [
+        "订单与库存"
+      ]
+    },
+    {
+      "url": "https://www.ebayinc.com/stories/news/ebay-unveils-collection-of-cars-inspired-by-gamings-most-iconic-rides/",
+      "event": "future-promo",
+      "relevant": false,
+      "reason": "未来展示及拍卖预告",
+      "tier": "T1",
+      "inputHash": "19bb2bacd20d7d3397b6b7f9e14c0da20d99e5d2f1664274193715d208db0890",
+      "questions": [
+        "投放与顾客触达"
+      ]
+    },
+    {
+      "url": "https://m.ebrun.com/716701.html",
+      "event": "title-only-social",
+      "relevant": false,
+      "reason": "仅标题和收入宣称",
+      "tier": "T2",
+      "inputHash": "d2a7ed0352eb2b2b10080f6d17c86cd8a65a1e91dc8e067c0ba332a2ee2488e3",
+      "questions": [
+        "AI实操"
+      ]
+    },
+    {
+      "url": "https://m.ebrun.com/717800.html",
+      "event": "roundup",
+      "relevant": false,
+      "reason": "只有日报标题，无新事件材料",
+      "tier": "T2",
+      "inputHash": "c24f654b61d9189480671fd29db1934175d775afc69568c82870cab4268cde66",
+      "questions": [
+        "一般行业动态"
+      ]
+    },
+    {
+      "url": "https://m.ebrun.com/717780.html",
+      "event": "title-only-retail",
+      "relevant": false,
+      "reason": "没有佐证材料，不从标题核证标签范围",
+      "tier": "T2",
+      "inputHash": "5081372e72df8c5292c0ac906e4bc05c1474794c1308a53347b757e730ec0c5b",
+      "questions": [
+        "店铺体验诊断"
+      ]
+    },
+    {
+      "url": "https://m.ebrun.com/716572.html",
+      "event": "title-only-ai-ad",
+      "relevant": false,
+      "reason": "只有基准数字与标题",
+      "tier": "T2",
+      "inputHash": "3ab17d11f5638847522164f45692049d47ed39b589b8faa10b650f635b90377a",
+      "questions": [
+        "AI实操",
+        "投放与顾客触达"
+      ]
+    }
+  ]
+}

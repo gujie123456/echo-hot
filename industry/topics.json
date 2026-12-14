@@ -1,0 +1,32 @@
+{
+  "groups": [
+    { "key": "company", "name": "平台与企业", "blurb": "按实际平台追踪规则、产品与经营变化，不把关联企业混为一谈" },
+    { "key": "field", "name": "经营方向", "blurb": "从流量、履约到跨境与数字化，追踪可核查的产业变化" },
+    { "key": "genre", "name": "内容形态", "blurb": "按规则、研究、实践与观点阅读，区分事实和推断" }
+  ],
+  "topics": [
+    { "slug": "jd", "name": "京东", "group": "company", "entityId": "jd", "definition": "京东平台规则、零售经营、供应链与企业动态。" },
+    { "slug": "taobao-tmall", "name": "淘宝天猫", "group": "company", "entityId": "taobao-tmall", "definition": "淘宝与天猫的规则、流量、商家服务和经营变化。" },
+    { "slug": "pinduoduo", "name": "拼多多", "group": "company", "entityId": "pinduoduo", "definition": "拼多多平台规则、商家运营与经营动态，不默认包含Temu。" },
+    { "slug": "douyin", "name": "抖音电商", "group": "company", "entityId": "douyin", "definition": "抖音电商与抖店的内容经营、直播、规则和商家产品。" },
+    { "slug": "kuaishou", "name": "快手", "group": "company", "entityId": "kuaishou", "definition": "快手电商的直播、经营机制与平台变化。" },
+    { "slug": "xiaohongshu", "name": "小红书", "group": "company", "entityId": "xiaohongshu", "definition": "小红书的内容商业化、品牌经营、店铺与平台规则。" },
+    { "slug": "weixin-store", "name": "微信小店", "group": "company", "entityId": "weixin-store", "definition": "微信小店的交易、店铺考核、带货准入与经营变化。" },
+    { "slug": "meituan", "name": "美团", "group": "company", "entityId": "meituan", "definition": "美团商家的本地零售、门店经营、即时配送和平台工具。" },
+    { "slug": "amazon", "name": "Amazon", "group": "company", "entityId": "amazon", "definition": "Amazon卖家政策、市场服务、履约和零售经营变化。" },
+    { "slug": "temu", "name": "Temu", "group": "company", "entityId": "temu", "definition": "Temu平台的商家规则、市场拓展与跨境经营变化。" },
+    { "slug": "tiktok-shop", "name": "TikTok Shop", "group": "company", "entityId": "tiktok-shop", "definition": "TikTok Shop的市场、卖家规则与内容电商实践。" },
+    { "slug": "shopee", "name": "Shopee", "group": "company", "entityId": "shopee", "definition": "Shopee各市场的卖家服务、平台政策与经营变化。" },
+    { "slug": "traffic", "name": "流量与转化", "group": "field", "tags": ["搜索推荐", "广告投放", "转化"], "definition": "搜索、推荐和广告机制，以及有证据的转化实践。" },
+    { "slug": "live-commerce", "name": "直播与内容电商", "group": "field", "tags": ["直播电商", "内容电商"], "definition": "直播、短视频和内容平台的经营机制与可迁移方法。" },
+    { "slug": "supply-chain", "name": "供应链与履约", "group": "field", "tags": ["供应链物流", "仓储履约"], "definition": "采购、库存、仓储、配送和逆向物流的事实与实践。" },
+    { "slug": "cross-border", "name": "跨境经营", "group": "field", "tags": ["跨境经营", "出海"], "definition": "市场准入、本地化与跨境平台经营；具体义务需核对正式文件。" },
+    { "slug": "digital-commerce", "name": "产业数字化", "group": "field", "tags": ["B2B", "ERP/SaaS"], "definition": "B2B交易与电商企业数字化工具的实际变化。" },
+    { "slug": "ai-commerce", "name": "AI电商应用", "group": "field", "tags": ["AI应用"], "definition": "选品、素材、客服和经营分析中的具体AI能力与限制。" },
+    { "slug": "compliance", "name": "监管与合规", "group": "field", "tags": ["政策/监管", "税务", "知识产权", "数据安全"], "definition": "正式政策、执法与有依据的解读，不构成法律或税务意见。" },
+    { "slug": "platform-rules", "name": "规则更新", "group": "genre", "tags": ["规则更新"], "definition": "平台明确发布的规则修订、适用范围与生效日期。" },
+    { "slug": "practice", "name": "教程与实践", "group": "genre", "tags": ["教程/实践", "运营实践"], "definition": "有条件、步骤与证据的可复用经营方法。" },
+    { "slug": "research", "name": "研究与数据", "group": "genre", "tags": ["论文/研究", "评测/基准"], "definition": "注明对象、方法、样本和限制的研究或评测。" },
+    { "slug": "analysis", "name": "观点与分析", "group": "genre", "tags": ["观点分析", "消费趋势"], "definition": "以事实为依据的解释和判断，与已确认事实分开阅读。" }
+  ]
+}
