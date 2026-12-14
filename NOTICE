@@ -1,0 +1,17 @@
+ECHO HOT is a derivative of AIHOT (https://github.com/KKKKhazix/AIHOT).
+The MIT License applies to the source code, including the original work below.
+
+AIHOT
+Copyright (c) 2026 数字生命卡兹克. The code is licensed under the MIT License (LICENSE).
+
+The name "AIHOT" and the AIHOT logo are not licensed under the MIT License. Please use your own name
+and logo for your site.
+
+This repository also contains third-party material under its own terms:
+
+- assets/og-fonts/: Noto Sans SC, SIL Open Font License 1.1 (assets/og-fonts/LICENSE).
+
+The source list in industry/sources.json is empty. A source adapter does not
+convey rights to third-party data, trademarks or content. Review each provider's
+terms separately. See site/pages/licenses/ for third-party terms and the
+source attribution logic in site/pages/. No private feed archive is included.
