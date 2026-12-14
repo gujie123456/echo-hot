@@ -1,0 +1,39 @@
+name: Expand verified ECHO HOT source snapshot
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'gujie123456/echo-hot' && github.actor == 'gujie123456' && github.event.before == '076c48e89211e2568c87a184c029a0f807bed711'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Check the approved archive and materialize its source files
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo '58adc270f777e3b655c961db8b3725bf5a8053a4fa02aead639533f6e4841184  echo-hot.zip' | sha256sum --check
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          with ZipFile('echo-hot.zip') as z:
+              for info in z.infolist():
+                  if info.is_dir(): continue
+                  path = Path(info.filename).relative_to('echo-hot')
+                  assert '..' not in path.parts and not path.is_absolute() and '.git' not in path.parts
+                  if path.parts[:2] == ('.github', 'workflows'): continue
+                  path.parent.mkdir(parents=True,exist_ok=True)
+                  path.write_bytes(z.read(info))
+                  path.chmod(0o755 if info.external_attr >> 16 & 0o111 else 0o644)
+          PY
+          git rm echo-hot.zip
+          git add -A -- . ':(exclude).github/workflows'
+          git -c core.quotePath=true ls-files -s | grep -v 'workflows/' | sha256sum | grep '^d88798348308cac85859f3ff14a5080621be63c054a31e562010481bfa522729 '
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm "Expand verified ECHO HOT source snapshot"
+          git push origin HEAD:main
