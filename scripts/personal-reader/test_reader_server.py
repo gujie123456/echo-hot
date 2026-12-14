@@ -2,6 +2,7 @@
 import contextlib
 from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as Waiting
+import errno
 import fcntl
 import json
 from http.client import HTTPConnection
@@ -16,6 +17,7 @@ from unittest.mock import patch
 from urllib.parse import quote
 
 import run
+import reader_server
 from reader_server import ensure_reader, is_reader, reader_key, stop_reader
 
 
@@ -125,6 +127,25 @@ class UpdateHistoryTest(unittest.TestCase):
 
 
 class ReaderServerTest(unittest.TestCase):
+    def test_loopback_reader_does_not_wait_for_reverse_dns(self):
+        with patch.object(socket, "getfqdn", side_effect=AssertionError("unexpected reverse lookup")):
+            with reader_server.open_reader_server(0) as server:
+                self.assertEqual(server.server_name, "127.0.0.1")
+                self.assertEqual(server.server_port, server.socket.getsockname()[1])
+                self.assertGreater(server.server_port, 0)
+
+    def test_rebind_retries_only_a_temporarily_busy_port(self):
+        busy = OSError(errno.EADDRINUSE, "busy")
+        with patch.object(reader_server, "ReaderServer", side_effect=[busy, busy, "ready"]) as bind:
+            self.assertEqual(reader_server.open_reader_server(18573), "ready")
+            self.assertEqual(bind.call_count, 3)
+            for args, _ in bind.call_args_list:
+                self.assertEqual(args[0], ("127.0.0.1", 18573))
+        with patch.object(reader_server, "ReaderServer", side_effect=PermissionError()) as bind:
+            with self.assertRaises(PermissionError):
+                reader_server.open_reader_server(18573)
+            self.assertEqual(bind.call_count, 1)
+
     def test_private_page_can_be_reopened_after_restart(self):
         with tempfile.TemporaryDirectory() as tmp:
             state = Path(tmp) / "personal-reader"

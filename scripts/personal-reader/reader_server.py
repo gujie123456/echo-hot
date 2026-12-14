@@ -1,4 +1,5 @@
 """Local HTTP origin for the personal reader's generated files and browser marks."""
+import errno
 import fcntl
 import hashlib
 import hmac
@@ -8,6 +9,7 @@ import os
 from pathlib import Path
 import re
 import secrets
+from socketserver import TCPServer
 import subprocess
 import sys
 import time
@@ -110,8 +112,29 @@ def is_reader(key, port):
         conn.close()
 
 
+class ReaderServer(ThreadingHTTPServer):
+    # A bookmark must always reach a single process on this exact loopback port.
+    allow_reuse_port = False
+
+    def server_bind(self):
+        # HTTPServer normally performs a reverse DNS lookup, even for 127.0.0.1.
+        TCPServer.server_bind(self)
+        self.server_name, self.server_port = self.server_address[:2]
+
+
+def open_reader_server(port):
+    deadline = time.monotonic() + 1
+    while True:
+        try:
+            return ReaderServer(("127.0.0.1", port), ReaderHandler)
+        except OSError as exc:
+            if exc.errno != errno.EADDRINUSE or time.monotonic() >= deadline:
+                raise
+            time.sleep(0.05)
+
+
 def serve(state, port):
-    with ThreadingHTTPServer(("127.0.0.1", port), ReaderHandler) as server:
+    with open_reader_server(port) as server:
         server.key = reader_key(state)
         server.state = state
         server.timeout = 0.5
@@ -129,16 +152,19 @@ def ensure_reader(state, port=READER_PORT):
         with (state / "reader-server.log").open("a") as log:
             proc = subprocess.Popen([sys.executable, "-B", __file__, str(state), str(port)],
                                     stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
-        for _ in range(60):
+        started = time.monotonic()
+        while proc.poll() is None and time.monotonic() - started < 6:
             if is_reader(key, port):
                 return proc
-            if proc.poll() is not None:
-                break
             time.sleep(0.05)
+        elapsed = time.monotonic() - started
         if proc.poll() is None:
+            reason = "等待启动超时"
             proc.terminate()
             proc.wait(timeout=3)
-        raise RuntimeError(f"无法在本机端口 {port} 启动阅读页，请查看 reader-server.log。")
+        else:
+            reason = f"进程退出码 {proc.returncode}"
+        raise RuntimeError(f"无法在本机端口 {port} 启动阅读页（{reason}，耗时 {elapsed:.2f} 秒），请查看 reader-server.log。")
 
 
 def stop_reader(state, port=READER_PORT):
